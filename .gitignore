@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 运行产生的数据（附录 A：data/ 写入 .gitignore）
+data/
+
+# 索引文件：由程序生成，删掉后可重建（自测项③）
+notes/index.json
+index.json
+
+# 自测产物
+mock_ollama.log
+
+# 本机工具与大模型文件（不入仓库）
+tools/
+models/
+
+# WorkBuddy 工作区内部目录
+.workbuddy/
+
+# 编辑器 / 系统杂项
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
